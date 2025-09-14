@@ -1,0 +1,534 @@
+# Professional Multi‑Page Portfolio — Files
+
+Below are the full files for your updated portfolio. Copy each code block into files with the given filenames and keep them together in one folder (e.g. `portfolio/`).
+
+---
+
+## `index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prabhoda B — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="avatar.png" alt="Prabhoda" class="avatar" />
+        <div>
+          <h1>Prabhoda B</h1>
+          <p class="muted">Computer Science & Engineering • VCET Puttur</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-hero">
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Hello, I’m <span class="accent">Prabhoda</span></h2>
+        <p class="lead">I build reliable software, explore algorithms, and solve problems with clean code. Currently a CSE student at VCET Puttur — I enjoy web development, systems programming, and competitive coding.</p>
+        <p class="cta">
+          <a class="btn" href="projects.html">See Projects</a>
+          <a class="btn outline" href="contact.html">Get in Touch</a>
+        </p>
+      </div>
+      <div class="hero-card">
+        <div class="card">
+          <h3>Quick info</h3>
+          <ul class="info-list">
+            <li><strong>Location:</strong> Puttur, India</li>
+            <li><strong>Study:</strong> B.Tech — Computer Science</li>
+            <li><strong>Interests:</strong> Web dev, Algorithms, IoT</li>
+          </ul>
+          <a class="link-inline" href="about.html">More about me →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase">
+      <h3>Selected Projects</h3>
+      <div class="grid">
+        <article class="card project-card">
+          <h4>Project One — Web App</h4>
+          <p>Brief description of a web application, the key tech used (HTML/CSS/JS, Node.js) and outcome.</p>
+          <p class="small">Role: Developer · Tools: HTML, CSS, JavaScript</p>
+        </article>
+        <article class="card project-card">
+          <h4>Project Two — Algorithmic</h4>
+          <p>Short description highlighting algorithms, performance improvements, or competitive programming achievements.</p>
+          <p class="small">Role: Problem Solver · Tools: C/C++</p>
+        </article>
+        <article class="card project-card">
+          <h4>IoT Mini‑Project</h4>
+          <p>Describe sensors, microcontroller used (e.g., Arduino/ESP32) and what the project does.</p>
+          <p class="small">Role: Hardware & Software · Tools: Arduino, Python</p>
+        </article>
+      </div>
+      <p class="center"><a href="projects.html" class="btn outline">View all projects</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Prabhoda B — Built with care.</p>
+      <p class="muted">Made for academic & professional showcase.</p>
+    </div>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+## `about.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Prabhoda B</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand small">
+        <img src="avatar.png" alt="Prabhoda" class="avatar" />
+        <div>
+          <h1>Prabhoda B</h1>
+          <p class="muted">Computer Science & Engineering</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content">
+    <article class="card">
+      <h2>About Me</h2>
+      <p>Hello 👋 I’m <strong>Prabhoda B</strong>, a Computer Science and Engineering student at VCET Puttur. I love solving problems, exploring algorithms, and creating solutions with technology. My ambition is to become a skilled professional who can bridge ideas and execution with impactful software solutions.</p>
+
+      <h3>Highlights</h3>
+      <ul>
+        <li>Strong foundations in Data Structures & Algorithms</li>
+        <li>Experience building web apps and small IoT systems</li>
+        <li>Comfortable with C/C++, Python, JavaScript and basic DevOps</li>
+        <li>Active learner: online courses, hands-on projects, and competitions</li>
+      </ul>
+
+      <h3>Download</h3>
+      <p><a class="link-inline" href="resume.pdf">Download resume (PDF)</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 Prabhoda B</div>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+## `education.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Education — Prabhoda B</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand small">
+        <img src="avatar.png" alt="Prabhoda" class="avatar" />
+        <div>
+          <h1>Prabhoda B</h1>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html" class="active">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content">
+    <article class="card">
+      <h2>Education</h2>
+      <dl class="edu-list">
+        <dt>B.Tech — Computer Science & Engineering</dt>
+        <dd>Visvesvaraya College of Engineering and Technology (VCET), Puttur — expected graduation: 2026</dd>
+
+        <dt>Higher Secondary</dt>
+        <dd>Board — Year, notable achievements or percentages (fill details)</dd>
+
+        <dt>Secondary School</dt>
+        <dd>Board — Year, notable achievements (fill details)</dd>
+      </dl>
+
+      <h3>Relevant coursework</h3>
+      <p>Data Structures, Algorithms, Operating Systems, Database Systems, Computer Networks, Web Technologies, IoT Basics</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 Prabhoda B</div>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+## `skills.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skills — Prabhoda B</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand small">
+        <img src="avatar.png" alt="Prabhoda" class="avatar" />
+        <div><h1>Prabhoda B</h1></div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html" class="active">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content">
+    <article class="card">
+      <h2>Skills & Tools</h2>
+      <div class="skill-grid">
+        <div class="skill">
+          <h4>C / C++</h4>
+          <p>Strong fundamentals in data structures and competitive programming.</p>
+        </div>
+        <div class="skill">
+          <h4>Python</h4>
+          <p>Scripting, small automation tasks, basic ML experimentation.</p>
+        </div>
+        <div class="skill">
+          <h4>Web Development</h4>
+          <p>HTML, CSS, JavaScript, basic Node/Express.</p>
+        </div>
+        <div class="skill">
+          <h4>IoT & Embedded</h4>
+          <p>Arduino, ESP32, sensor interfacing and small firmware.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 Prabhoda B</div>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+## `projects.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Prabhoda B</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand small">
+        <img src="avatar.png" alt="Prabhoda" class="avatar" />
+        <div><h1>Prabhoda B</h1></div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card project-card">
+        <h3>Smart Home Controller</h3>
+        <p>Web + ESP32 based controller to manage lights & sensors from a browser. Features: scheduling, remote toggle.</p>
+        <p class="small">Tech: HTML/CSS/JS, ESP32, MQTT</p>
+      </article>
+
+      <article class="card project-card">
+        <h3>Data Structure Visualizer</h3>
+        <p>A small visualization tool to demonstrate sorting and tree algorithms for educational use.</p>
+        <p class="small">Tech: JavaScript, Canvas</p>
+      </article>
+
+      <article class="card project-card">
+        <h3>File Compressor (Academic)</h3>
+        <p>Implemented basic image/audio compression techniques as part of coursework.</p>
+        <p class="small">Tech: C/C++, DSP concepts</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 Prabhoda B</div>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+## `certificates.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Certificates — Prabhoda B</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand small">
+        <img src="avatar.png" alt="Prabhoda" class="avatar" />
+        <div><h1>Prabhoda B</h1></div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="certificates.html" class="active">Certificates</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content">
+    <h2>Certificates & Courses</h2>
+    <div class="card">
+      <ul>
+        <li>Infosys Springboard — Audio Compression</li>
+        <li>Infosys Springboard — Image Compression</li>
+        <li>Infosys Springboard — Data Structures</li>
+        <li>Infosys Springboard — Website Development</li>
+        <li>Infosys Springboard — IoT Basics</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 Prabhoda B</div>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+## `contact.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Prabhoda B</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand small">
+        <img src="avatar.png" alt="Prabhoda" class="avatar" />
+        <div><h1>Prabhoda B</h1></div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content">
+    <article class="card contact-card">
+      <h2>Contact</h2>
+      <p>If you’d like to collaborate or have questions, reach out:</p>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+        <li><strong>Phone:</strong> +91‑XXXXXXXXXX</li>
+        <li><strong>Location:</strong> Puttur, India</li>
+      </ul>
+
+      <h3>Or send a quick message</h3>
+      <form action="#" class="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" placeholder="Your name" />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" placeholder="you@mail.com" />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Hi Prabhoda..."></textarea>
+
+        <p><button class="btn" type="submit">Send message</button></p>
+      </form>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 Prabhoda B</div>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+## `style.css`
+
+```css
+/* Professional dark theme with teal accent */
+:root{
+  --bg: #071024; /* deep navy */
+  --card: #0e1724; /* card background */
+  --muted: #9aa7b2;
+  --text: #e6eef6;
+  --accent: #00c0d6;
+  --accent-2: #6ee7b7;
+  --glass: rgba(255,255,255,0.03);
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:var(--text);background:linear-gradient(180deg,var(--bg),#041226);-webkit-font-smoothing:antialiased}
+.container{max-width:1000px;margin:0 auto;padding:24px}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:center}
+.brand.small h1{font-size:18px}
+.avatar{width:56px;height:56px;border-radius:12px;object-fit:cover;border:2px solid rgba(255,255,255,0.06)}
+.site-header{backdrop-filter:blur(6px);background:linear-gradient(90deg, rgba(255,255,255,0.01), rgba(255,255,255,0.01));border-bottom:1px solid rgba(255,255,255,0.03)}
+.nav a{color:var(--muted);text-decoration:none;margin-left:12px;padding:10px 8px;border-radius:8px}
+.nav a.active, .nav a:hover{color:var(--text);background:var(--glass)}
+.main-hero{padding:40px 0}
+.hero{display:flex;gap:28px;align-items:stretch}
+.hero-text{flex:1}
+.hero-text h2{font-size:32px;margin:0 0 12px}
+.lead{color:var(--muted);line-height:1.6}
+.accent{color:var(--accent)}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#00121a;text-decoration:none;font-weight:600;margin-right:10px;border:none}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.hero-card{width:320px}
+.info-list{list-style:none;padding:0;margin:8px 0 0}
+.info-list li{padding:6px 0;color:var(--muted)}
+.showcase{margin-top:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:12px}
+.project-card h4{margin:0 0 8px}
+.small{font-size:13px;color:var(--muted)}
+.content{padding:28px 0}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.skill{padding:12px;background:rgba(255,255,255,0.01);border-radius:10px}
+.site-footer{border-top:1px solid rgba(255,255,255,0.02);padding:18px 0;margin-top:40px;color:var(--muted)}
+.muted{color:var(--muted)}
+.link-inline{color:var(--accent);text-decoration:none}
+.contact-form input, .contact-form textarea{width:100%;padding:10px;margin:6px 0 12px;border-radius:8px;background:#071827;border:1px solid rgba(255,255,255,0.03);color:var(--text);resize:vertical}
+.center{text-align:center}
+
+/* Responsive */
+@media (max-width:880px){
+  .hero{flex-direction:column}
+  .hero-card{width:100%}
+  .nav{display:none}
+}
+```
+
+---
+
+## `README.txt`
+
+```
+How to use:
+1. Put all HTML files and style.css in the same folder.
+2. Add images: "avatar.png" and optionally "favicon.png". If you don't have them, remove the <img> tags or replace their paths.
+3. Replace placeholder texts (email, phone, education details) with your real data.
+4. Open index.html in a browser to view the site.
+
+If you want, I can produce a zipped package of these files or host it on GitHub Pages and give you step-by-step deploy instructions.
+```
+
+---
+
+End of files.
